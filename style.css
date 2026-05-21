@@ -1,0 +1,282 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#050816;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* LOGO */
+
+.logo{
+    position:absolute;
+    top:28px;
+    left:45px;
+    color:#d8b4fe;
+    font-weight:bold;
+    font-size:28px;
+    letter-spacing:2px;
+    z-index:1000;
+}
+
+/* HERO */
+
+.modern-hero{
+    min-height:100vh;
+    background:linear-gradient(135deg,#050816,#12071f,#1a0b2e);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:relative;
+    padding:40px 8%;
+}
+
+/* NAVBAR */
+
+.top-nav{
+    position:absolute;
+    top:35px;
+    display:flex;
+    gap:40px;
+}
+
+.top-nav a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.top-nav a:hover{
+    color:#c084fc;
+}
+
+/* STARS */
+
+.star{
+    position:absolute;
+    font-size:50px;
+    color:white;
+    animation:float 3s ease-in-out infinite;
+}
+
+.star1{
+    left:12%;
+    top:40%;
+}
+
+.star2{
+    right:12%;
+    top:25%;
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+/* HERO CONTENT */
+
+.hero-content h1{
+    font-size:90px;
+    line-height:1.2;
+    font-weight:bold;
+}
+
+.hero-content span{
+    color:#a855f7;
+}
+
+.hero-content h2{
+    margin-top:20px;
+    font-size:32px;
+    color:#d1d5db;
+    font-weight:500;
+}
+
+.hero-content button{
+    margin-top:40px;
+    padding:18px 40px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(135deg,#9333ea,#7e22ce);
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    transition:0.4s;
+    box-shadow:0 0 20px rgba(168,85,247,0.5);
+}
+
+.hero-content button:hover{
+    transform:translateY(-5px);
+}
+
+/* SECTION */
+
+.section{
+    padding:90px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:45px;
+    margin-bottom:50px;
+    color:white;
+}
+
+/* ABOUT */
+
+.about-container{
+    display:flex;
+    align-items:center;
+    gap:50px;
+    background:#0f172a;
+    padding:50px;
+    border-radius:30px;
+}
+
+.about-image img{
+    width:320px;
+    border-radius:25px;
+    border:4px solid #a855f7;
+    box-shadow:0 0 25px rgba(168,85,247,0.7);
+}
+
+.about-content p{
+    font-size:30px;
+    line-height:2;
+    color:#d1d5db;
+}
+
+/* CARD */
+
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#111827;
+    padding:35px;
+    border-radius:25px;
+    text-align:center;
+    transition:0.4s;
+    border:1px solid rgba(168,85,247,0.2);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(168,85,247,0.5);
+}
+
+.card i{
+    font-size:45px;
+    color:#a855f7;
+    margin-bottom:20px;
+}
+
+.card h3{
+    font-size:26px;
+    margin-bottom:20px;
+}
+
+.card p{
+    font-size:18px;
+    line-height:1.8;
+    color:#d1d5db;
+}
+
+.education-details{
+    margin-top:20px;
+    background:#1e293b;
+    padding:20px;
+    border-radius:15px;
+    line-height:2;
+}
+
+.education-details p{
+    font-size:17px;
+}
+
+/* CONTACT BUTTON */
+
+.view-btn{
+
+    margin-top:20px;
+    padding:12px 28px;
+    border:none;
+    border-radius:30px;
+    background:linear-gradient(135deg,#9333ea,#7e22ce);
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.view-btn:hover{
+
+    transform:scale(1.05);
+    box-shadow:0 0 15px rgba(168,85,247,0.6);
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+    .top-nav{
+        gap:18px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero-content h1{
+        font-size:55px;
+    }
+
+    .hero-content h2{
+        font-size:24px;
+    }
+
+    .hero-content button{
+        font-size:16px;
+        padding:14px 28px;
+    }
+
+    .section-title{
+        font-size:35px;
+    }
+
+    .about-container{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .about-image img{
+        width:240px;
+    }
+
+    .about-content p{
+        font-size:20px;
+    }
+
+}
